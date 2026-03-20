@@ -1,1 +1,1 @@
-# Hamzisticcs---Integrated-Perimeter-Defense-Host-Resiliency-pfSense-Wazuh-
+# Hamzisticcs - Integrated Perimeter Defense Host Resiliency pfSense Wazuh
